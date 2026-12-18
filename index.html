@@ -1,0 +1,327 @@
+```html
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ansh Success Classes | 0 Level se Topper banne ka safar - Raebareli</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        display: ['"Poppins"', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            navy: '#0f2a5c',
+                            navyDark: '#091b3d',
+                            blue: '#17408b',
+                            gold: '#d4a017',
+                            goldHover: '#b8860b',
+                            soft: '#f4f7fb',
+                            ink: '#111827',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Ensure every element is strictly visible on load - NO opacity:0 bugs */
+        section, div, header, footer {
+            opacity: 1 !important;
+        }
+
+        /* Smooth Scrolling Ticker */
+        @keyframes tickerMove {
+            0% { transform: translateX(0%); }
+            100% { transform: translateX(-50%); }
+        }
+        .ticker-track {
+            display: flex;
+            width: max-content;
+            animation: tickerMove 32s linear infinite;
+        }
+        .ticker-track:hover {
+            animation-play-state: paused;
+        }
+
+        /* Hero Rich Royal Blue Gradient */
+        .hero-bg {
+            background: linear-gradient(135deg, #091b3d 0%, #0f2a5c 55%, #17408b 100%);
+        }
+
+        /* Premium Tactile Selector Pills */
+        .pill-btn {
+            transition: all 0.22s ease;
+            border: 1.5px solid #cbd5e1;
+            background-color: #ffffff;
+            color: #111827;
+        }
+        .dark .pill-btn {
+            border-color: #334155;
+            background-color: #1e293b;
+            color: #f1f5f9;
+        }
+        .pill-btn:hover {
+            transform: translateY(-2px);
+            border-color: #d4a017;
+            box-shadow: 0 6px 14px -4px rgba(15, 42, 92, 0.15);
+        }
+        .pill-btn.pill-active {
+            background: linear-gradient(135deg, #0f2a5c 0%, #17408b 100%) !important;
+            color: #ffffff !important;
+            border-color: #d4a017 !important;
+            box-shadow: 0 8px 20px -4px rgba(15, 42, 92, 0.35);
+            transform: translateY(-1px);
+        }
+        .dark .pill-btn.pill-active {
+            background: linear-gradient(135deg, #d4a017 0%, #f59e0b 100%) !important;
+            color: #091b3d !important;
+            border-color: #fef08a !important;
+        }
+
+        /* Quiz Option Buttons */
+        .quiz-option {
+            transition: all 0.18s ease;
+        }
+        .quiz-option:hover:not(:disabled) {
+            border-color: #d4a017;
+            background-color: #eff6ff;
+            transform: translateX(4px);
+        }
+        .dark .quiz-option:hover:not(:disabled) {
+            border-color: #d4a017;
+            background-color: #1e293b;
+        }
+
+        /* Admin Demo Edit Mode Highlight */
+        body.demo-edit-mode .editable-demo {
+            outline: 2.5px dashed #d4a017;
+            outline-offset: 4px;
+            position: relative;
+        }
+        body.demo-edit-mode .editable-demo::after {
+            content: 'EDITABLE DEMO';
+            position: absolute;
+            top: -12px;
+            right: 12px;
+            background: #d4a017;
+            color: #091b3d;
+            font-size: 10px;
+            font-weight: 800;
+            padding: 2px 8px;
+            border-radius: 999px;
+            z-index: 30;
+            letter-spacing: 0.05em;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+        }
+
+        /* Clean scrollbar */
+        ::-webkit-scrollbar { width: 8px; height: 8px; }
+        ::-webkit-scrollbar-track { background: #f4f7fb; }
+        ::-webkit-scrollbar-thumb { background: #0f2a5c; border-radius: 4px; }
+        .dark ::-webkit-scrollbar-track { background: #0f172a; }
+        .dark ::-webkit-scrollbar-thumb { background: #d4a017; }
+    </style>
+</head>
+<body class="bg-brand-soft dark:bg-slate-950 text-brand-ink dark:text-slate-100 antialiased overflow-x-hidden transition-colors duration-200">
+
+    <!-- 1. TOP NOTICE TICKER -->
+    <div class="bg-brand-navyDark text-white py-2.5 overflow-hidden flex items-center border-b border-brand-gold/40">
+        <div class="bg-brand-gold text-brand-navyDark font-extrabold text-[11px] uppercase tracking-wider px-4 py-1 rounded-r-full shrink-0 z-10 shadow-md flex items-center gap-1.5">
+            <i class="fa-solid fa-bullhorn"></i> Notices
+        </div>
+        <div class="overflow-hidden w-full">
+            <div class="ticker-track text-xs sm:text-sm font-medium text-slate-100 gap-12 px-4">
+                <span class="whitespace-nowrap"><strong class="text-brand-gold">NMMS 2026 MOCK TEST:</strong> Weekly OMR &amp; -0.25 Negative Marking Test every Sunday at 8:30 AM.</span>
+                <span class="whitespace-nowrap"><strong class="text-brand-gold">SCHOLARSHIP TEST:</strong> Register for the upcoming Sunday Scholarship Test &amp; win up to 50% fee waiver!</span>
+                <span class="whitespace-nowrap"><strong class="text-brand-gold">NEW BATCHES OPEN:</strong> Class 1–10 (UP Board, ICSE, CBSE) — Free 3-Day Demo Class Live Now!</span>
+                <!-- Duplicate for seamless loop -->
+                <span class="whitespace-nowrap"><strong class="text-brand-gold">NMMS 2026 MOCK TEST:</strong> Weekly OMR &amp; -0.25 Negative Marking Test every Sunday at 8:30 AM.</span>
+                <span class="whitespace-nowrap"><strong class="text-brand-gold">SCHOLARSHIP TEST:</strong> Register for the upcoming Sunday Scholarship Test &amp; win up to 50% fee waiver!</span>
+                <span class="whitespace-nowrap"><strong class="text-brand-gold">NEW BATCHES OPEN:</strong> Class 1–10 (UP Board, ICSE, CBSE) — Free 3-Day Demo Class Live Now!</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. STICKY NAVBAR -->
+    <header class="sticky top-0 z-40 bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Brand Logo -->
+                <a href="#" class="flex items-center gap-3 shrink-0">
+                    <div class="w-11 h-11 rounded-xl bg-brand-navy dark:bg-brand-gold flex items-center justify-center text-brand-gold dark:text-brand-navyDark font-display font-extrabold text-xl shadow-md">
+                        A
+                    </div>
+                    <div>
+                        <div class="font-display font-extrabold text-lg sm:text-xl text-brand-navy dark:text-white leading-tight">
+                            Ansh Success <span class="text-brand-gold">Classes</span>
+                        </div>
+                        <div class="text-[11px] font-semibold text-slate-500 dark:text-slate-400">
+                            0 Level se Topper banne ka safar
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Desktop Nav -->
+                <nav class="hidden lg:flex items-center gap-5 text-sm font-bold text-slate-700 dark:text-slate-200">
+                    <a href="#courses" class="hover:text-brand-navy dark:hover:text-brand-gold transition">Courses</a>
+                    <a href="#fees" class="hover:text-brand-navy dark:hover:text-brand-gold transition">Fees</a>
+                    <a href="#timetable" class="hover:text-brand-navy dark:hover:text-brand-gold transition">Timetable</a>
+                    <a href="#faculty" class="hover:text-brand-navy dark:hover:text-brand-gold transition">Faculty</a>
+                    <a href="#live-quiz" class="hover:text-brand-navy dark:hover:text-brand-gold transition flex items-center gap-1.5">
+                        <span class="w-2 h-2 rounded-full bg-red-500 animate-pulse"></span> Live Quiz
+                    </a>
+                    <a href="#notes" class="hover:text-brand-navy dark:hover:text-brand-gold transition">Notes</a>
+                    <a href="#gallery" class="hover:text-brand-navy dark:hover:text-brand-gold transition">Gallery</a>
+                    <a href="#faq" class="hover:text-brand-navy dark:hover:text-brand-gold transition">FAQ</a>
+                    <button id="theme-toggle" type="button" aria-label="Toggle Theme" class="w-10 h-10 rounded-xl bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-brand-navy dark:text-brand-gold hover:bg-slate-200 dark:hover:bg-slate-700 transition flex items-center justify-center">
+                        <i class="fa-solid fa-moon dark:hidden"></i>
+                        <i class="fa-solid fa-sun hidden dark:inline"></i>
+                    </button>
+                    <a href="#admission" class="bg-brand-navy hover:bg-brand-blue dark:bg-brand-gold dark:hover:bg-brand-goldHover text-white dark:text-brand-navyDark px-5 py-2.5 rounded-xl shadow-md transition">
+                        Book Free Demo
+                    </a>
+                </nav>
+
+                <!-- Mobile Controls -->
+                <div class="flex items-center gap-2 lg:hidden">
+                    <button id="mobile-theme-toggle" type="button" aria-label="Toggle Theme" class="w-10 h-10 rounded-xl bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-brand-navy dark:text-brand-gold flex items-center justify-center">
+                        <i class="fa-solid fa-moon dark:hidden"></i>
+                        <i class="fa-solid fa-sun hidden dark:inline"></i>
+                    </button>
+                    <button id="mobile-menu-btn" type="button" aria-label="Open Menu" class="w-10 h-10 rounded-xl bg-brand-navy text-white flex items-center justify-center">
+                        <i class="fa-solid fa-bars text-lg"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 shadow-xl px-4 py-4 space-y-2">
+            <a href="#courses" class="mobile-link block px-4 py-2.5 rounded-xl font-semibold text-slate-800 dark:text-slate-100 hover:bg-slate-100 dark:hover:bg-slate-800">Courses &amp; Batches</a>
+            <a href="#fees" class="mobile-link block px-4 py-2.5 rounded-xl font-semibold text-slate-800 dark:text-slate-100 hover:bg-slate-100 dark:hover:bg-slate-800">Fee Structure</a>
+            <a href="#timetable" class="mobile-link block px-4 py-2.5 rounded-xl font-semibold text-slate-800 dark:text-slate-100 hover:bg-slate-100 dark:hover:bg-slate-800">Weekly Timetable</a>
+            <a href="#faculty" class="mobile-link block px-4 py-2.5 rounded-xl font-semibold text-slate-800 dark:text-slate-100 hover:bg-slate-100 dark:hover:bg-slate-800">Founder &amp; Faculty</a>
+            <a href="#live-quiz" class="mobile-link block px-4 py-2.5 rounded-xl font-semibold text-slate-800 dark:text-slate-100 hover:bg-slate-100 dark:hover:bg-slate-800">Free NMMS Live Quiz</a>
+            <a href="#notes" class="mobile-link block px-4 py-2.5 rounded-xl font-semibold text-slate-800 dark:text-slate-100 hover:bg-slate-100 dark:hover:bg-slate-800">Study Material &amp; Notes</a>
+            <a href="#gallery" class="mobile-link block px-4 py-2.5 rounded-xl font-semibold text-slate-800 dark:text-slate-100 hover:bg-slate-100 dark:hover:bg-slate-800">Toppers &amp; Gallery</a>
+            <a href="#faq" class="mobile-link block px-4 py-2.5 rounded-xl font-semibold text-slate-800 dark:text-slate-100 hover:bg-slate-100 dark:hover:bg-slate-800">FAQ</a>
+            <a href="#admission" class="mobile-link block text-center mt-2 px-4 py-3 rounded-xl font-bold bg-brand-gold text-brand-navyDark shadow">Book Free Demo Class</a>
+        </div>
+    </header>
+
+    <!-- 3. HERO SECTION -->
+    <section class="hero-bg text-white py-14 sm:py-20 lg:py-24 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                <!-- Left Hero Content -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 bg-white/15 border border-white/25 px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold text-brand-gold">
+                        <i class="fa-solid fa-location-dot"></i> Near Bus Stop, Raebareli, Uttar Pradesh
+                    </div>
+
+                    <h1 class="font-display text-3xl sm:text-5xl lg:text-6xl font-extrabold leading-tight tracking-tight text-white">
+                        0 Level se <span class="text-brand-gold">Topper</span> banne ka bharosemand safar.
+                    </h1>
+
+                    <p class="text-slate-100 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        Trusted coaching for <strong>Classes 1 to 10 (UP Board, ICSE, CBSE)</strong> and competitive exams including <strong>NMMS, Navodaya (JNVST) &amp; Sainik School</strong>. Strong foundation, personal mentorship, and weekly OMR test series.
+                    </p>
+
+                    <!-- Trust Badges -->
+                    <div class="flex flex-wrap justify-center lg:justify-start gap-2.5">
+                        <span class="bg-white/15 border border-brand-gold/40 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold text-white flex items-center gap-2">
+                            <i class="fa-solid fa-shield-halved text-brand-gold"></i> NDA Written Exam Qualified Founder
+                        </span>
+                        <span class="bg-white/15 border border-brand-gold/40 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold text-white flex items-center gap-2">
+                            <i class="fa-solid fa-award text-brand-gold"></i> 3× DM Honored &amp; 1× PM Honored
+                        </span>
+                    </div>
+
+                    <!-- CTA Buttons -->
+                    <div class="flex flex-col sm:flex-row justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#admission" class="bg-brand-gold hover:bg-brand-goldHover text-brand-navyDark font-extrabold px-8 py-4 rounded-xl shadow-lg transition text-center text-sm sm:text-base">
+                            <i class="fa-regular fa-calendar-check mr-2"></i> Book Free 3-Day Demo
+                        </a>
+                        <a href="#live-quiz" class="bg-white/15 hover:bg-white/25 border border-white/30 text-white font-bold px-8 py-4 rounded-xl transition text-center text-sm sm:text-base">
+                            <i class="fa-solid fa-bolt text-brand-gold mr-2"></i> Try Live NMMS Quiz
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Floating Stat Card -->
+                <div class="lg:col-span-5">
+                    <div class="editable-demo bg-white text-brand-ink rounded-3xl p-6 sm:p-8 shadow-2xl border-2 border-brand-gold/40">
+                        <div class="flex items-center justify-between border-b border-slate-200 pb-4 mb-5">
+                            <div>
+                                <h2 class="font-display font-extrabold text-xl text-brand-navy">Institute Snapshot</h2>
+                                <p class="text-xs font-medium text-slate-500">Demo stats (editable anytime)</p>
+                            </div>
+                            <div class="w-11 h-11 rounded-xl bg-brand-navy text-brand-gold flex items-center justify-center text-lg shadow">
+                                <i class="fa-solid fa-chart-line"></i>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="bg-brand-soft rounded-2xl p-4 border border-slate-200">
+                                <div class="text-2xl sm:text-3xl font-extrabold text-brand-navy font-display">500+</div>
+                                <div class="text-xs font-semibold text-slate-600 mt-1">Students Mentored</div>
+                            </div>
+                            <div class="bg-brand-soft rounded-2xl p-4 border border-slate-200">
+                                <div class="text-2xl sm:text-3xl font-extrabold text-brand-gold font-display">95%+</div>
+                                <div class="text-xs font-semibold text-slate-600 mt-1">Board Pass Rate</div>
+                            </div>
+                            <div class="bg-brand-soft rounded-2xl p-4 border border-slate-200">
+                                <div class="text-2xl sm:text-3xl font-extrabold text-brand-gold font-display">25+</div>
+                                <div class="text-xs font-semibold text-slate-600 mt-1">NMMS / JNVST Picks</div>
+                            </div>
+                            <div class="bg-brand-soft rounded-2xl p-4 border border-slate-200">
+                                <div class="text-2xl sm:text-3xl font-extrabold text-brand-navy font-display">100%</div>
+                                <div class="text-xs font-semibold text-slate-600 mt-1">Personal Attention</div>
+                            </div>
+                        </div>
+
+                        <div class="mt-5 pt-4 border-t border-slate-200 flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm font-semibold">
+                            <span class="text-slate-600"><i class="fa-regular fa-clock text-brand-gold mr-1.5"></i> Mon–Sat: 3:00 PM – 8:00 PM</span>
+                            <a href="tel:6306953513" class="text-brand-navy font-extrabold hover:text-brand-gold transition">
+                                <i class="fa-solid fa-phone mr-1"></i> 6306953513
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4A. COURSES & BATCH FILTER PILLS -->
+    <section id="courses" class="py-16 sm:py-20 bg-brand-soft dark:bg-slate-950">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="inline-block bg-blue-100 dark:bg-blue-900/50 text-brand-navy dark:text-brand-gold font-bold text-xs uppercase tracking-widest px-3.5 py-1.5 rounded-full">
+                    Academic Programs
+                </span>
+                <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-brand-navy dark:text-white mt-3">
+                    Courses &amp; Batches
+                </h2>
+                <p class="text-slate-600 dark:text-slate-300 mt-2 text-sm sm:text-base">
+                    Filter by class to explore our structured UP Board, ICSE, CBSE, and scholarship batches.
+                </p>
+            </div>
+
+            <!-- Upgraded Premium Course Filter Pills -->
+            <div class="flex flex-wrap justify
