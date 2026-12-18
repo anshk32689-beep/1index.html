@@ -1,4 +1,3 @@
-'''Ansh kumar 
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 <head>
@@ -324,4 +323,937 @@
             </div>
 
             <!-- Upgraded Premium Course Filter Pills -->
-            <div class="flex flex-wrap justify
+            <div class="flex flex-wrap justify-center gap-2.5 sm:gap-3 mb-10 bg-white dark:bg-slate-900 p-2.5 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm max-w-4xl mx-auto">
+                <button type="button" onclick="filterCourses('all', this)" class="course-pill pill-btn pill-active px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold flex items-center gap-2">
+                    <i class="fa-solid fa-layer-group"></i> All Batches
+                </button>
+                <button type="button" onclick="filterCourses('class1-5', this)" class="course-pill pill-btn px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold flex items-center gap-2">
+                    <i class="fa-solid fa-child-reaching"></i> Class 1–5
+                </button>
+                <button type="button" onclick="filterCourses('class6-8', this)" class="course-pill pill-btn px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold flex items-center gap-2">
+                    <i class="fa-solid fa-book-open"></i> Class 6–8
+                </button>
+                <button type="button" onclick="filterCourses('class9-10', this)" class="course-pill pill-btn px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold flex items-center gap-2">
+                    <i class="fa-solid fa-graduation-cap"></i> Class 9–10
+                </button>
+                <button type="button" onclick="filterCourses('competitive', this)" class="course-pill pill-btn px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold flex items-center gap-2">
+                    <i class="fa-solid fa-trophy text-brand-gold"></i> NMMS &amp; Navodaya
+                </button>
+            </div>
+
+            <!-- Courses Grid -->
+            <div class="grid md:grid-cols-2 gap-6 lg:gap-8">
+                <div class="course-card bg-white dark:bg-slate-900 rounded-3xl p-7 border border-slate-200 dark:border-slate-800 shadow-sm hover:shadow-xl transition flex flex-col justify-between" data-cat="class1-5">
+                    <div>
+                        <div class="flex flex-wrap justify-between gap-2 mb-4">
+                            <span class="bg-blue-100 dark:bg-blue-900/50 text-brand-navy dark:text-blue-200 text-xs font-bold px-3 py-1 rounded-full">ICSE • UP Board • CBSE</span>
+                            <span class="bg-amber-100 dark:bg-amber-900/40 text-amber-800 dark:text-brand-gold text-xs font-bold px-3 py-1 rounded-full">0-Level Base</span>
+                        </div>
+                        <h3 class="font-display text-2xl font-bold text-brand-navy dark:text-white">Foundation Batch (Classes 1–5)</h3>
+                        <p class="text-slate-600 dark:text-slate-300 text-sm mt-2">Strong fundamentals in Maths, Science, English, Hindi Grammar, and Civics with daily homework help.</p>
+                        <ul class="mt-5 space-y-2 text-sm text-slate-700 dark:text-slate-200">
+                            <li><i class="fa-solid fa-circle-check text-brand-gold mr-2"></i> Concept clarity from absolute 0 level</li>
+                            <li><i class="fa-solid fa-circle-check text-brand-gold mr-2"></i> Reading, writing &amp; spoken confidence</li>
+                            <li><i class="fa-solid fa-circle-check text-brand-gold mr-2"></i> Small batch size with personal care</li>
+                        </ul>
+                    </div>
+                    <div class="mt-6 pt-5 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between gap-3">
+                        <span class="text-xs font-bold text-slate-500 dark:text-slate-400"><i class="fa-regular fa-clock mr-1"></i> 3:00 PM – 4:30 PM</span>
+                        <button type="button" onclick="bookCourse('Foundation Batch (Classes 1–5)')" class="bg-brand-navy hover:bg-brand-blue dark:bg-brand-gold dark:text-brand-navyDark text-white text-sm font-bold px-5 py-2.5 rounded-xl transition">Book Demo</button>
+                    </div>
+                </div>
+
+                <div class="course-card bg-white dark:bg-slate-900 rounded-3xl p-7 border border-slate-200 dark:border-slate-800 shadow-sm hover:shadow-xl transition flex flex-col justify-between" data-cat="class6-8">
+                    <div>
+                        <div class="flex flex-wrap justify-between gap-2 mb-4">
+                            <span class="bg-blue-100 dark:bg-blue-900/50 text-brand-navy dark:text-blue-200 text-xs font-bold px-3 py-1 rounded-full">UP Board • ICSE • CBSE</span>
+                            <span class="bg-green-100 dark:bg-green-900/40 text-green-800 dark:text-green-300 text-xs font-bold px-3 py-1 rounded-full">Most Popular</span>
+                        </div>
+                        <h3 class="font-display text-2xl font-bold text-brand-navy dark:text-white">Middle School Track (Classes 6–8)</h3>
+                        <p class="text-slate-600 dark:text-slate-300 text-sm mt-2">Deep subject mastery with chapter-wise worksheets, preparing students for high school and scholarships.</p>
+                        <ul class="mt-5 space-y-2 text-sm text-slate-700 dark:text-slate-200">
+                            <li><i class="fa-solid fa-circle-check text-brand-gold mr-2"></i> Complete Maths, Science, English &amp; Hindi</li>
+                            <li><i class="fa-solid fa-circle-check text-brand-gold mr-2"></i> Weekly unit tests &amp; doubt counters</li>
+                            <li><i class="fa-solid fa-circle-check text-brand-gold mr-2"></i> Bilingual notes (Hindi + English)</li>
+                        </ul>
+                    </div>
+                    <div class="mt-6 pt-5 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between gap-3">
+                        <span class="text-xs font-bold text-slate-500 dark:text-slate-400"><i class="fa-regular fa-clock mr-1"></i> 4:30 PM – 6:00 PM</span>
+                        <button type="button" onclick="bookCourse('Middle School (Classes 6–8)')" class="bg-brand-navy hover:bg-brand-blue dark:bg-brand-gold dark:text-brand-navyDark text-white text-sm font-bold px-5 py-2.5 rounded-xl transition">Book Demo</button>
+                    </div>
+                </div>
+
+                <div class="course-card bg-white dark:bg-slate-900 rounded-3xl p-7 border border-slate-200 dark:border-slate-800 shadow-sm hover:shadow-xl transition flex flex-col justify-between" data-cat="class9-10">
+                    <div>
+                        <div class="flex flex-wrap justify-between gap-2 mb-4">
+                            <span class="bg-blue-100 dark:bg-blue-900/50 text-brand-navy dark:text-blue-200 text-xs font-bold px-3 py-1 rounded-full">UP Board • CBSE • ICSE</span>
+                            <span class="bg-amber-100 dark:bg-amber-900/40 text-amber-800 dark:text-brand-gold text-xs font-bold px-3 py-1 rounded-full">Board Focus</span>
+                        </div>
+                        <h3 class="font-display text-2xl font-bold text-brand-navy dark:text-white">High School Board (Classes 9–10)</h3>
+                        <p class="text-slate-600 dark:text-slate-300 text-sm mt-2">Result-oriented board exam strategy, previous year papers, and mock tests to score 90%+.</p>
+                        <ul class="mt-5 space-y-2 text-sm text-slate-700 dark:text-slate-200">
+                            <li><i class="fa-solid fa-circle-check text-brand-gold mr-2"></i> Maths, Science, English &amp; Social Studies</li>
+                            <li><i class="fa-solid fa-circle-check text-brand-gold mr-2"></i> Full-syllabus mock tests &amp; copy evaluation</li>
+                            <li><i class="fa-solid fa-circle-check text-brand-gold mr-2"></i> Answer-writing &amp; time-management coaching</li>
+                        </ul>
+                    </div>
+                    <div class="mt-6 pt-5 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between gap-3">
+                        <span class="text-xs font-bold text-slate-500 dark:text-slate-400"><i class="fa-regular fa-clock mr-1"></i> 6:00 PM – 8:00 PM</span>
+                        <button type="button" onclick="bookCourse('High School Board (Classes 9–10)')" class="bg-brand-navy hover:bg-brand-blue dark:bg-brand-gold dark:text-brand-navyDark text-white text-sm font-bold px-5 py-2.5 rounded-xl transition">Book Demo</button>
+                    </div>
+                </div>
+
+                <div class="course-card hero-bg text-white rounded-3xl p-7 border-2 border-brand-gold shadow-lg flex flex-col justify-between" data-cat="competitive">
+                    <div>
+                        <div class="flex flex-wrap justify-between gap-2 mb-4">
+                            <span class="bg-brand-gold text-brand-navyDark text-xs font-extrabold px-3 py-1 rounded-full">Special Competitive</span>
+                            <span class="bg-white/20 text-white text-xs font-bold px-3 py-1 rounded-full">Limited Seats</span>
+                        </div>
+                        <h3 class="font-display text-2xl font-bold text-white">NMMS, Navodaya (JNVST) &amp; Sainik School</h3>
+                        <p class="text-slate-100 text-sm mt-2">Scholarship &amp; entrance exam preparation with OMR speed drills and negative marking practice.</p>
+                        <ul class="mt-5 space-y-2 text-sm text-slate-100">
+                            <li><i class="fa-solid fa-star text-brand-gold mr-2"></i> MAT (Reasoning) + SAT (Maths, Science, SST)</li>
+                            <li><i class="fa-solid fa-star text-brand-gold mr-2"></i> Weekly Sunday OMR Test Series</li>
+                            <li><i class="fa-solid fa-star text-brand-gold mr-2"></i> NDA-style discipline &amp; exam temperament</li>
+                        </ul>
+                    </div>
+                    <div class="mt-6 pt-5 border-t border-white/20 flex items-center justify-between gap-3">
+                        <span class="text-xs font-bold text-brand-gold"><i class="fa-solid fa-trophy mr-1"></i> Scholarship Track</span>
+                        <button type="button" onclick="bookCourse('NMMS / Navodaya / Sainik School')" class="bg-brand-gold hover:bg-brand-goldHover text-brand-navyDark text-sm font-extrabold px-5 py-2.5 rounded-xl transition">Book Demo</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4B. INTERACTIVE FEE STRUCTURE -->
+    <section id="fees" class="py-16 sm:py-20 bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="inline-block bg-amber-100 dark:bg-amber-900/40 text-amber-800 dark:text-brand-gold font-bold text-xs uppercase tracking-widest px-3.5 py-1.5 rounded-full">
+                    Editable Demo Fees
+                </span>
+                <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-brand-navy dark:text-white mt-3">
+                    Affordable Fee Structure
+                </h2>
+                <p class="text-slate-600 dark:text-slate-300 mt-2 text-sm sm:text-base">
+                    Switch between Monthly and Yearly Combo plans to see your savings.
+                </p>
+
+                <!-- Upgraded Segmented Billing Toggle -->
+                <div class="inline-flex items-center p-1.5 mt-6 rounded-2xl bg-slate-100 dark:bg-slate-800 border border-slate-300 dark:border-slate-700 shadow-inner">
+                    <button type="button" id="fee-monthly-btn" onclick="setFeeMode('monthly')" class="pill-btn pill-active px-6 py-2.5 rounded-xl text-xs sm:text-sm font-extrabold">
+                        Monthly Plan
+                    </button>
+                    <button type="button" id="fee-yearly-btn" onclick="setFeeMode('yearly')" class="pill-btn px-6 py-2.5 rounded-xl text-xs sm:text-sm font-extrabold flex items-center gap-2 ml-1">
+                        Yearly / Combo
+                        <span class="bg-green-500 text-white text-[10px] font-extrabold px-2 py-0.5 rounded-full animate-pulse">Save 20%</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6 lg:gap-8">
+                <!-- Plan 1 -->
+                <div class="editable-demo bg-brand-soft dark:bg-slate-800 rounded-3xl p-7 border border-slate-200 dark:border-slate-700 flex flex-col justify-between">
+                    <div>
+                        <span class="text-xs font-extrabold uppercase text-brand-navy dark:text-brand-gold">Classes 1–5</span>
+                        <h3 class="font-display text-xl font-bold text-brand-navy dark:text-white mt-1">Primary Foundation</h3>
+                        <div class="mt-4 flex items-baseline gap-1">
+                            <span class="fee-amount text-4xl font-extrabold text-brand-navy dark:text-white" data-monthly="₹600" data-yearly="₹5,760">₹600</span>
+                            <span class="fee-unit text-xs font-semibold text-slate-500 dark:text-slate-400">/ month</span>
+                        </div>
+                        <ul class="mt-5 space-y-2.5 text-sm text-slate-700 dark:text-slate-200">
+                            <li><i class="fa-solid fa-check text-green-600 mr-2"></i>0-Level Base Building</li>
+                            <li><i class="fa-solid fa-check text-green-600 mr-2"></i>All Core Subjects + Grammar</li>
+                            <li><i class="fa-solid fa-check text-green-600 mr-2"></i>Daily Homework Support</li>
+                        </ul>
+                    </div>
+                    <button type="button" onclick="bookCourse('Foundation Batch (Classes 1–5)')" class="mt-6 w-full py-3 rounded-xl border-2 border-brand-navy dark:border-brand-gold text-brand-navy dark:text-brand-gold font-bold hover:bg-brand-navy hover:text-white dark:hover:bg-brand-gold dark:hover:text-brand-navyDark transition text-sm">Select Plan</button>
+                </div>
+
+                <!-- Plan 2 -->
+                <div class="editable-demo hero-bg text-white rounded-3xl p-7 border-2 border-brand-gold shadow-xl flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-xs font-extrabold uppercase text-brand-gold">Classes 6–8 &amp; NMMS</span>
+                            <span class="bg-brand-gold text-brand-navyDark text-[10px] font-extrabold px-2.5 py-0.5 rounded-full">POPULAR</span>
+                        </div>
+                        <h3 class="font-display text-xl font-bold mt-1">Middle + Scholarship</h3>
+                        <div class="mt-4 flex items-baseline gap-1">
+                            <span class="fee-amount text-4xl font-extrabold text-brand-gold" data-monthly="₹900" data-yearly="₹8,640">₹900</span>
+                            <span class="fee-unit text-xs font-semibold text-slate-200">/ month</span>
+                        </div>
+                        <ul class="mt-5 space-y-2.5 text-sm text-slate-100">
+                            <li><i class="fa-solid fa-check text-brand-gold mr-2"></i>UP Board • ICSE • CBSE</li>
+                            <li><i class="fa-solid fa-check text-brand-gold mr-2"></i>Weekly Sunday OMR Tests</li>
+                            <li><i class="fa-solid fa-check text-brand-gold mr-2"></i>Bilingual PDF Notes &amp; Sheets</li>
+                            <li><i class="fa-solid fa-check text-brand-gold mr-2"></i>NMMS &amp; Navodaya Prep</li>
+                        </ul>
+                    </div>
+                    <button type="button" onclick="bookCourse('Middle School (Classes 6–8)')" class="mt-6 w-full py-3 rounded-xl bg-brand-gold hover:bg-brand-goldHover text-brand-navyDark font-extrabold transition text-sm shadow">Book Free Demo</button>
+                </div>
+
+                <!-- Plan 3 -->
+                <div class="editable-demo bg-brand-soft dark:bg-slate-800 rounded-3xl p-7 border border-slate-200 dark:border-slate-700 flex flex-col justify-between">
+                    <div>
+                        <span class="text-xs font-extrabold uppercase text-brand-navy dark:text-brand-gold">Classes 9–10</span>
+                        <h3 class="font-display text-xl font-bold text-brand-navy dark:text-white mt-1">High School Topper</h3>
+                        <div class="mt-4 flex items-baseline gap-1">
+                            <span class="fee-amount text-4xl font-extrabold text-brand-navy dark:text-white" data-monthly="₹1,200" data-yearly="₹11,520">₹1,200</span>
+                            <span class="fee-unit text-xs font-semibold text-slate-500 dark:text-slate-400">/ month</span>
+                        </div>
+                        <ul class="mt-5 space-y-2.5 text-sm text-slate-700 dark:text-slate-200">
+                            <li><i class="fa-solid fa-check text-green-600 mr-2"></i>Maths, Science, English &amp; SST</li>
+                            <li><i class="fa-solid fa-check text-green-600 mr-2"></i>Board Mock Test Series</li>
+                            <li><i class="fa-solid fa-check text-green-600 mr-2"></i>Dedicated Doubt Counter</li>
+                        </ul>
+                    </div>
+                    <button type="button" onclick="bookCourse('High School Board (Classes 9–10)')" class="mt-6 w-full py-3 rounded-xl border-2 border-brand-navy dark:border-brand-gold text-brand-navy dark:text-brand-gold font-bold hover:bg-brand-navy hover:text-white dark:hover:bg-brand-gold dark:hover:text-brand-navyDark transition text-sm">Select Plan</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4C. WEEKLY BATCH TIMETABLE -->
+    <section id="timetable" class="py-16 sm:py-20 bg-brand-soft dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-8">
+                <span class="inline-block bg-blue-100 dark:bg-blue-900/50 text-brand-navy dark:text-brand-gold font-bold text-xs uppercase tracking-widest px-3.5 py-1.5 rounded-full">Schedule</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-brand-navy dark:text-white mt-3">Weekly Batch Timetable</h2>
+            </div>
+
+            <!-- Timetable Filter Pills -->
+            <div class="flex flex-wrap justify-center gap-2.5 mb-8">
+                <button type="button" onclick="filterTimetable('all', this)" class="tt-pill pill-btn pill-active px-5 py-2 rounded-xl text-xs sm:text-sm font-bold">All Classes</button>
+                <button type="button" onclick="filterTimetable('1-5', this)" class="tt-pill pill-btn px-5 py-2 rounded-xl text-xs sm:text-sm font-bold">Class 1–5</button>
+                <button type="button" onclick="filterTimetable('6-8', this)" class="tt-pill pill-btn px-5 py-2 rounded-xl text-xs sm:text-sm font-bold">Class 6–8</button>
+                <button type="button" onclick="filterTimetable('9-10', this)" class="tt-pill pill-btn px-5 py-2 rounded-xl text-xs sm:text-sm font-bold">Class 9–10</button>
+                <button type="button" onclick="filterTimetable('nmms', this)" class="tt-pill pill-btn px-5 py-2 rounded-xl text-xs sm:text-sm font-bold">NMMS / Navodaya</button>
+            </div>
+
+            <div class="overflow-x-auto bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 shadow-sm">
+                <table class="w-full text-left border-collapse min-w-[640px]">
+                    <thead>
+                        <tr class="bg-brand-navy text-white text-xs uppercase tracking-wider">
+                            <th class="p-4 font-bold">Batch / Class</th>
+                            <th class="p-4 font-bold">Days</th>
+                            <th class="p-4 font-bold">Timing</th>
+                            <th class="p-4 font-bold">Subjects Covered</th>
+                            <th class="p-4 font-bold">Mode</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-200 dark:divide-slate-800 text-sm">
+                        <tr class="tt-row hover:bg-slate-50 dark:hover:bg-slate-800/60" data-batch="1-5">
+                            <td class="p-4 font-bold text-brand-navy dark:text-white">Class 1–5 Foundation</td>
+                            <td class="p-4 text-slate-600 dark:text-slate-300">Mon – Sat</td>
+                            <td class="p-4 font-bold text-brand-blue dark:text-brand-gold">3:00 PM – 4:30 PM</td>
+                            <td class="p-4 text-slate-600 dark:text-slate-300">Maths, Science, English &amp; Hindi</td>
+                            <td class="p-4"><span class="bg-green-100 text-green-800 text-xs font-bold px-2.5 py-1 rounded-full">Offline</span></td>
+                        </tr>
+                        <tr class="tt-row hover:bg-slate-50 dark:hover:bg-slate-800/60" data-batch="6-8">
+                            <td class="p-4 font-bold text-brand-navy dark:text-white">Class 6–8 (UP / ICSE)</td>
+                            <td class="p-4 text-slate-600 dark:text-slate-300">Mon – Sat</td>
+                            <td class="p-4 font-bold text-brand-blue dark:text-brand-gold">4:30 PM – 6:00 PM</td>
+                            <td class="p-4 text-slate-600 dark:text-slate-300">Maths, Science, Eng, Hindi, Civics</td>
+                            <td class="p-4"><span class="bg-green-100 text-green-800 text-xs font-bold px-2.5 py-1 rounded-full">Offline</span></td>
+                        </tr>
+                        <tr class="tt-row hover:bg-slate-50 dark:hover:bg-slate-800/60" data-batch="9-10">
+                            <td class="p-4 font-bold text-brand-navy dark:text-white">Class 9–10 Board</td>
+                            <td class="p-4 text-slate-600 dark:text-slate-300">Mon – Sat</td>
+                            <td class="p-4 font-bold text-brand-blue dark:text-brand-gold">6:00 PM – 8:00 PM</td>
+                            <td class="p-4 text-slate-600 dark:text-slate-300">Maths, Science, English &amp; SST</td>
+                            <td class="p-4"><span class="bg-green-100 text-green-800 text-xs font-bold px-2.5 py-1 rounded-full">Offline</span></td>
+                        </tr>
+                        <tr class="tt-row hover:bg-slate-50 dark:hover:bg-slate-800/60" data-batch="nmms">
+                            <td class="p-4 font-bold text-brand-navy dark:text-white">NMMS &amp; Navodaya (JNVST)</td>
+                            <td class="p-4 text-slate-600 dark:text-slate-300">Mon–Sat &amp; Sun Test</td>
+                            <td class="p-4 font-bold text-brand-blue dark:text-brand-gold">3:30 PM – 5:30 PM</td>
+                            <td class="p-4 text-slate-600 dark:text-slate-300">MAT (Reasoning) + SAT + OMR</td>
+                            <td class="p-4"><span class="bg-amber-100 text-amber-800 text-xs font-bold px-2.5 py-1 rounded-full">Offline + OMR</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. FOUNDER & FACULTY SECTION -->
+    <section id="faculty" class="py-16 sm:py-20 bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="inline-block bg-blue-100 dark:bg-blue-900/50 text-brand-navy dark:text-brand-gold font-bold text-xs uppercase tracking-widest px-3.5 py-1.5 rounded-full">Leadership</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-brand-navy dark:text-white mt-3">Founder &amp; Faculty Team</h2>
+            </div>
+
+            <!-- Ansh Kumar Spotlight -->
+            <div class="bg-brand-soft dark:bg-slate-800 rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-slate-700 grid lg:grid-cols-12 gap-8 items-center mb-10 shadow-sm">
+                <div class="lg:col-span-4 text-center">
+                    <div class="w-36 h-36 mx-auto rounded-3xl hero-bg border-4 border-brand-gold flex items-center justify-center text-brand-gold font-display text-5xl font-extrabold shadow-xl">
+                        AK
+                    </div>
+                    <h3 class="font-display text-2xl font-extrabold text-brand-navy dark:text-white mt-4">Ansh Kumar</h3>
+                    <p class="text-sm font-bold text-brand-blue dark:text-brand-gold">Founder &amp; Head Teacher</p>
+                    <p class="text-xs text-slate-600 dark:text-slate-300 mt-1">B.Sc. • Maths, Science, Hindi Grammar, English &amp; Civics</p>
+                </div>
+                <div class="lg:col-span-8 space-y-4">
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-brand-navy text-brand-gold text-xs font-bold px-3.5 py-1.5 rounded-full"><i class="fa-solid fa-star mr-1"></i> NDA Written Exam Qualified</span>
+                        <span class="bg-blue-100 dark:bg-blue-900/50 text-brand-navy dark:text-blue-100 text-xs font-bold px-3.5 py-1.5 rounded-full"><i class="fa-solid fa-award mr-1"></i> 3× DM Honored</span>
+                        <span class="bg-amber-100 dark:bg-amber-900/40 text-amber-800 dark:text-brand-gold text-xs font-bold px-3.5 py-1.5 rounded-full"><i class="fa-solid fa-medal mr-1"></i> 1× PM Honored</span>
+                    </div>
+                    <p class="text-slate-700 dark:text-slate-200 text-sm sm:text-base leading-relaxed">
+                        "Mera lakshya sirf syllabus complete karwana nahi hai, balki har bachche ke andar self-confidence, discipline, aur conceptual clarity paida karna hai. Hum har student ko <strong>0 level se topper</strong> banane par kaam karte hain."
+                    </p>
+                    <div class="flex flex-wrap items-center gap-4 pt-2 text-sm font-bold">
+                        <a href="https://wa.me/916306953513" target="_blank" class="text-green-700 dark:text-green-400 hover:underline flex items-center gap-1.5">
+                            <i class="fa-brands fa-whatsapp text-lg"></i> WhatsApp Ansh Sir
+                        </a>
+                        <span class="text-slate-300 dark:text-slate-600">|</span>
+                        <span class="text-red-600 dark:text-red-400 flex items-center gap-1.5">
+                            <i class="fa-brands fa-youtube text-lg"></i> Ansh Success point
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Additional Faculty Slots -->
+            <div class="grid sm:grid-cols-3 gap-6">
+                <div class="editable-demo bg-white dark:bg-slate-800 rounded-2xl p-6 border border-slate-200 dark:border-slate-700 text-center">
+                    <div class="w-14 h-14 mx-auto rounded-2xl bg-blue-100 dark:bg-slate-700 text-brand-navy dark:text-brand-gold flex items-center justify-center text-xl mb-3"><i class="fa-solid fa-square-root-variable"></i></div>
+                    <h4 class="font-display font-bold text-brand-navy dark:text-white">Senior Maths &amp; Science Faculty</h4>
+                    <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Name Editable Demo • Classes 6–10</p>
+                </div>
+                <div class="editable-demo bg-white dark:bg-slate-800 rounded-2xl p-6 border border-slate-200 dark:border-slate-700 text-center">
+                    <div class="w-14 h-14 mx-auto rounded-2xl bg-amber-100 dark:bg-slate-700 text-amber-700 dark:text-brand-gold flex items-center justify-center text-xl mb-3"><i class="fa-solid fa-language"></i></div>
+                    <h4 class="font-display font-bold text-brand-navy dark:text-white">English &amp; Hindi Mentor</h4>
+                    <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Name Editable Demo • Grammar &amp; Civics</p>
+                </div>
+                <div class="editable-demo bg-white dark:bg-slate-800 rounded-2xl p-6 border border-slate-200 dark:border-slate-700 text-center">
+                    <div class="w-14 h-14 mx-auto rounded-2xl bg-blue-100 dark:bg-slate-700 text-brand-navy dark:text-brand-gold flex items-center justify-center text-xl mb-3"><i class="fa-solid fa-brain"></i></div>
+                    <h4 class="font-display font-bold text-brand-navy dark:text-white">NMMS &amp; Reasoning Mentor</h4>
+                    <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Name Editable Demo • OMR &amp; JNVST</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. INTERACTIVE LIVE NMMS / CLASS 8 PRACTICE QUIZ -->
+    <section id="live-quiz" class="py-16 sm:py-20 hero-bg text-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-8">
+                <span class="inline-block bg-brand-gold text-brand-navyDark font-extrabold text-xs uppercase tracking-widest px-3.5 py-1.5 rounded-full">
+                    Free Online Practice
+                </span>
+                <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-white mt-3">Live NMMS / Class 8 Quiz</h2>
+                <p class="text-slate-200 text-sm sm:text-base mt-2">5 Real MCQs • +1.0 for Correct • -0.25 Negative Marking • Instant Explanation</p>
+            </div>
+
+            <div class="bg-white dark:bg-slate-900 text-brand-ink dark:text-slate-100 rounded-3xl p-6 sm:p-8 shadow-2xl border-2 border-brand-gold">
+                <!-- Quiz Status Bar -->
+                <div class="flex flex-wrap justify-between items-center gap-3 pb-4 mb-6 border-b border-slate-200 dark:border-slate-700 text-xs sm:text-sm font-bold">
+                    <span id="quiz-progress" class="bg-brand-navy text-white px-3.5 py-1.5 rounded-full">Question 1 / 5</span>
+                    <span id="quiz-subject" class="bg-amber-100 dark:bg-amber-900/50 text-amber-900 dark:text-brand-gold px-3.5 py-1.5 rounded-full">Maths</span>
+                    <span class="text-red-600 dark:text-red-400 flex items-center gap-1.5"><i class="fa-regular fa-clock"></i> <span id="quiz-timer">02:00</span></span>
+                    <span class="text-brand-navy dark:text-brand-gold">Score: <span id="quiz-score">0.00</span></span>
+                </div>
+
+                <!-- Quiz Active Content -->
+                <div id="quiz-body">
+                    <h3 id="quiz-question" class="font-display text-lg sm:text-xl font-bold text-brand-navy dark:text-white mb-5">Loading question...</h3>
+                    <div id="quiz-options" class="grid sm:grid-cols-2 gap-3.5"></div>
+                    <div id="quiz-explanation" class="hidden mt-5 p-4 rounded-xl text-sm font-medium border"></div>
+                    <div class="mt-6 flex justify-end">
+                        <button type="button" id="quiz-next-btn" class="hidden bg-brand-navy hover:bg-brand-blue dark:bg-brand-gold dark:text-brand-navyDark text-white font-bold px-6 py-3 rounded-xl shadow transition">
+                            Next Question <i class="fa-solid fa-arrow-right ml-1.5"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Quiz Final Scorecard -->
+                <div id="quiz-result" class="hidden text-center py-6 space-y-4">
+                    <div class="w-16 h-16 mx-auto rounded-full bg-amber-100 text-brand-gold flex items-center justify-center text-3xl">
+                        <i class="fa-solid fa-trophy"></i>
+                    </div>
+                    <h3 class="font-display text-2xl font-extrabold text-brand-navy dark:text-white">Quiz Completed!</h3>
+                    <p class="text-slate-600 dark:text-slate-300 text-sm">Final Score (with -0.25 negative marking):</p>
+                    <div id="quiz-final-score" class="text-4xl font-extrabold text-brand-navy dark:text-brand-gold font-display">0.00 / 5.00</div>
+                    <div class="pt-3 flex flex-wrap justify-center gap-3">
+                        <button type="button" onclick="startQuiz()" class="bg-brand-navy hover:bg-brand-blue text-white font-bold px-6 py-3 rounded-xl text-sm transition">
+                            <i class="fa-solid fa-rotate-right mr-1.5"></i> Retry Quiz
+                        </button>
+                        <a href="#admission" class="bg-brand-gold hover:bg-brand-goldHover text-brand-navyDark font-extrabold px-6 py-3 rounded-xl text-sm transition">
+                            Join NMMS Batch
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. STUDY MATERIAL / NOTES DOWNLOAD CENTER -->
+    <section id="notes" class="py-16 sm:py-20 bg-white dark:bg-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+                <div>
+                    <span class="inline-block bg-blue-100 dark:bg-blue-900/50 text-brand-navy dark:text-brand-gold font-bold text-xs uppercase tracking-widest px-3.5 py-1.5 rounded-full">Free Notes</span>
+                    <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-brand-navy dark:text-white mt-3">Study Material Center</h2>
+                </div>
+                <div class="flex flex-wrap gap-2">
+                    <button type="button" onclick="filterNotes('all', this)" class="note-pill pill-btn pill-active px-4 py-2 rounded-xl text-xs font-bold">All</button>
+                    <button type="button" onclick="filterNotes('maths', this)" class="note-pill pill-btn px-4 py-2 rounded-xl text-xs font-bold">Maths</button>
+                    <button type="button" onclick="filterNotes('science', this)" class="note-pill pill-btn px-4 py-2 rounded-xl text-xs font-bold">Science</button>
+                    <button type="button" onclick="filterNotes('nmms', this)" class="note-pill pill-btn px-4 py-2 rounded-xl text-xs font-bold">NMMS / JNVST</button>
+                </div>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="note-card bg-brand-soft dark:bg-slate-800 rounded-2xl p-6 border border-slate-200 dark:border-slate-700 flex flex-col justify-between" data-sub="maths">
+                    <div>
+                        <span class="bg-blue-100 dark:bg-blue-900/50 text-brand-navy dark:text-blue-200 text-xs font-bold px-2.5 py-1 rounded-md">Class 8 • Maths</span>
+                        <h4 class="font-display font-bold text-lg text-brand-navy dark:text-white mt-3">Algebra &amp; Linear Equations Formula Sheet</h4>
+                        <p class="text-xs text-slate-600 dark:text-slate-300 mt-1">PDF • 12 Pages • Hindi &amp; English</p>
+                    </div>
+                    <button type="button" onclick="openNoteModal('Algebra & Linear Equations Formula Sheet')" class="mt-5 w-full bg-brand-navy hover:bg-brand-blue dark:bg-brand-gold dark:text-brand-navyDark text-white font-bold text-sm py-2.5 rounded-xl transition">
+                        <i class="fa-solid fa-file-arrow-down mr-1.5"></i> Preview / Request PDF
+                    </button>
+                </div>
+                <div class="note-card bg-brand-soft dark:bg-slate-800 rounded-2xl p-6 border border-slate-200 dark:border-slate-700 flex flex-col justify-between" data-sub="science">
+                    <div>
+                        <span class="bg-green-100 dark:bg-green-900/40 text-green-800 dark:text-green-300 text-xs font-bold px-2.5 py-1 rounded-md">Class 10 • Science</span>
+                        <h4 class="font-display font-bold text-lg text-brand-navy dark:text-white mt-3">Physics Numericals &amp; Diagrams Booklet</h4>
+                        <p class="text-xs text-slate-600 dark:text-slate-300 mt-1">PDF • 18 Pages • UP Board &amp; CBSE</p>
+                    </div>
+                    <button type="button" onclick="openNoteModal('Physics Numericals & Diagrams Booklet')" class="mt-5 w-full bg-brand-navy hover:bg-brand-blue dark:bg-brand-gold dark:text-brand-navyDark text-white font-bold text-sm py-2.5 rounded-xl transition">
+                        <i class="fa-solid fa-file-arrow-down mr-1.5"></i> Preview / Request PDF
+                    </button>
+                </div>
+                <div class="note-card bg-brand-soft dark:bg-slate-800 rounded-2xl p-6 border border-slate-200 dark:border-slate-700 flex flex-col justify-between" data-sub="nmms">
+                    <div>
+                        <span class="bg-amber-100 dark:bg-amber-900/40 text-amber-800 dark:text-brand-gold text-xs font-bold px-2.5 py-1 rounded-md">NMMS • JNVST</span>
+                        <h4 class="font-display font-bold text-lg text-brand-navy dark:text-white mt-3">50 Most Expected Reasoning (MAT) MCQs</h4>
+                        <p class="text-xs text-slate-600 dark:text-slate-300 mt-1">PDF • 15 Pages • With Answer Key</p>
+                    </div>
+                    <button type="button" onclick="openNoteModal('50 Most Expected Reasoning (MAT) MCQs')" class="mt-5 w-full bg-brand-navy hover:bg-brand-blue dark:bg-brand-gold dark:text-brand-navyDark text-white font-bold text-sm py-2.5 rounded-xl transition">
+                        <i class="fa-solid fa-file-arrow-down mr-1.5"></i> Preview / Request PDF
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. TOPPERS & CAMPUS GALLERY -->
+    <section id="gallery" class="py-16 sm:py-20 bg-brand-soft dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="inline-block bg-amber-100 dark:bg-amber-900/40 text-amber-800 dark:text-brand-gold font-bold text-xs uppercase tracking-widest px-3.5 py-1.5 rounded-full">Editable Demo Showcase</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-brand-navy dark:text-white mt-3">Toppers &amp; Achievements Gallery</h2>
+            </div>
+
+            <!-- Toppers Row -->
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-12 editable-demo">
+                <div class="bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200 dark:border-slate-800 text-center shadow-sm">
+                    <div class="w-16 h-16 mx-auto rounded-full bg-blue-100 text-brand-navy font-extrabold text-xl flex items-center justify-center mb-3">RS</div>
+                    <h4 class="font-display font-bold text-brand-navy dark:text-white">Rohan Singh</h4>
+                    <p class="text-xs text-slate-500 dark:text-slate-400">Class 10 (UP Board)</p>
+                    <div class="mt-3 inline-block bg-amber-100 text-amber-800 font-extrabold text-base px-4 py-1 rounded-full">94.5%</div>
+                </div>
+                <div class="bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200 dark:border-slate-800 text-center shadow-sm">
+                    <div class="w-16 h-16 mx-auto rounded-full bg-amber-100 text-amber-800 font-extrabold text-xl flex items-center justify-center mb-3">PK</div>
+                    <h4 class="font-display font-bold text-brand-navy dark:text-white">Priya Kumari</h4>
+                    <p class="text-xs text-slate-500 dark:text-slate-400">NMMS Scholarship</p>
+                    <div class="mt-3 inline-block bg-green-100 text-green-800 font-extrabold text-sm px-4 py-1.5 rounded-full">Selected ✓</div>
+                </div>
+                <div class="bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200 dark:border-slate-800 text-center shadow-sm">
+                    <div class="w-16 h-16 mx-auto rounded-full bg-blue-100 text-brand-navy font-extrabold text-xl flex items-center justify-center mb-3">AV</div>
+                    <h4 class="font-display font-bold text-brand-navy dark:text-white">Aman Verma</h4>
+                    <p class="text-xs text-slate-500 dark:text-slate-400">Class 8 (ICSE)</p>
+                    <div class="mt-3 inline-block bg-amber-100 text-amber-800 font-extrabold text-base px-4 py-1 rounded-full">92.0%</div>
+                </div>
+                <div class="bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200 dark:border-slate-800 text-center shadow-sm">
+                    <div class="w-16 h-16 mx-auto rounded-full bg-amber-100 text-amber-800 font-extrabold text-xl flex items-center justify-center mb-3">NS</div>
+                    <h4 class="font-display font-bold text-brand-navy dark:text-white">Neha Sharma</h4>
+                    <p class="text-xs text-slate-500 dark:text-slate-400">Navodaya (JNVST)</p>
+                    <div class="mt-3 inline-block bg-green-100 text-green-800 font-extrabold text-sm px-4 py-1.5 rounded-full">Selected ✓</div>
+                </div>
+            </div>
+
+            <!-- Gallery Filter Pills -->
+            <div class="flex flex-wrap justify-center gap-2.5 mb-8">
+                <button type="button" onclick="filterGallery('all', this)" class="gal-pill pill-btn pill-active px-5 py-2 rounded-xl text-xs sm:text-sm font-bold">All Highlights</button>
+                <button type="button" onclick="filterGallery('awards', this)" class="gal-pill pill-btn px-5 py-2 rounded-xl text-xs sm:text-sm font-bold">DM / PM Awards</button>
+                <button type="button" onclick="filterGallery('classroom', this)" class="gal-pill pill-btn px-5 py-2 rounded-xl text-xs sm:text-sm font-bold">Classroom</button>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <button type="button" onclick="openLightbox('3× District Magistrate (DM) Honor', 'Ansh Kumar honored 3 times by the District Magistrate for excellence and dedication.')" class="gal-card text-left bg-white dark:bg-slate-900 rounded-2xl p-6 border border-slate-200 dark:border-slate-800 hover:shadow-lg transition" data-cat="awards">
+                    <div class="h-32 rounded-xl hero-bg flex items-center justify-center text-brand-gold text-5xl mb-4"><i class="fa-solid fa-award"></i></div>
+                    <span class="text-[11px] font-bold uppercase text-brand-gold">Awards</span>
+                    <h4 class="font-display font-bold text-lg text-brand-navy dark:text-white mt-1">3× DM Honored Award</h4>
+                </button>
+                <button type="button" onclick="openLightbox('1× Prime Minister Honor', 'National-level recognition awarded to Ansh Kumar for discipline and academic contribution.')" class="gal-card text-left bg-white dark:bg-slate-900 rounded-2xl p-6 border border-slate-200 dark:border-slate-800 hover:shadow-lg transition" data-cat="awards">
+                    <div class="h-32 rounded-xl bg-amber-500 flex items-center justify-center text-brand-navyDark text-5xl mb-4"><i class="fa-solid fa-medal"></i></div>
+                    <span class="text-[11px] font-bold uppercase text-brand-gold">Awards</span>
+                    <h4 class="font-display font-bold text-lg text-brand-navy dark:text-white mt-1">1× PM Honored Recognition</h4>
+                </button>
+                <button type="button" onclick="openLightbox('Interactive Classroom & Doubt Desk', 'Focused offline teaching with small batch sizes, weekly OMR tests, and personal attention.')" class="gal-card text-left bg-white dark:bg-slate-900 rounded-2xl p-6 border border-slate-200 dark:border-slate-800 hover:shadow-lg transition" data-cat="classroom">
+                    <div class="h-32 rounded-xl bg-blue-100 dark:bg-slate-800 flex items-center justify-center text-brand-navy dark:text-brand-gold text-5xl mb-4"><i class="fa-solid fa-chalkboard-user"></i></div>
+                    <span class="text-[11px] font-bold uppercase text-brand-blue dark:text-brand-gold">Classroom</span>
+                    <h4 class="font-display font-bold text-lg text-brand-navy dark:text-white mt-1">Personal Doubt Sessions</h4>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. PARENT & STUDENT FAQ ACCORDION -->
+    <section id="faq" class="py-16 sm:py-20 bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-10">
+                <span class="inline-block bg-blue-100 dark:bg-blue-900/50 text-brand-navy dark:text-brand-gold font-bold text-xs uppercase tracking-widest px-3.5 py-1.5 rounded-full">Questions</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-brand-navy dark:text-white mt-3">Frequently Asked Questions</h2>
+            </div>
+
+            <div class="space-y-3">
+                <div class="faq-item bg-brand-soft dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 overflow-hidden">
+                    <button type="button" onclick="toggleFaq(this)" class="w-full p-5 text-left font-bold text-brand-navy dark:text-white flex justify-between items-center gap-4 text-sm sm:text-base">
+                        <span>1. How do you teach weak students from 0 level?</span>
+                        <i class="fa-solid fa-chevron-down text-brand-gold transition-transform duration-200"></i>
+                    </button>
+                    <div class="faq-body hidden px-5 pb-5 text-sm text-slate-700 dark:text-slate-300">We start every chapter from absolute basics with small batch sizes and daily doubt-clearing counters so every student gains confidence step by step.</div>
+                </div>
+                <div class="faq-item bg-brand-soft dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 overflow-hidden">
+                    <button type="button" onclick="toggleFaq(this)" class="w-full p-5 text-left font-bold text-brand-navy dark:text-white flex justify-between items-center gap-4 text-sm sm:text-base">
+                        <span>2. Are NMMS &amp; Navodaya (JNVST) OMR tests included?</span>
+                        <i class="fa-solid fa-chevron-down text-brand-gold transition-transform duration-200"></i>
+                    </button>
+                    <div class="faq-body hidden px-5 pb-5 text-sm text-slate-700 dark:text-slate-300">Yes! Weekly Sunday OMR tests with time limits and -0.25 negative marking practice are included for all scholarship batch students.</div>
+                </div>
+                <div class="faq-item bg-brand-soft dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 overflow-hidden">
+                    <button type="button" onclick="toggleFaq(this)" class="w-full p-5 text-left font-bold text-brand-navy dark:text-white flex justify-between items-center gap-4 text-sm sm:text-base">
+                        <span>3. Can we take a Free Demo Class before admission?</span>
+                        <i class="fa-solid fa-chevron-down text-brand-gold transition-transform duration-200"></i>
+                    </button>
+                    <div class="faq-body hidden px-5 pb-5 text-sm text-slate-700 dark:text-slate-300">Yes, every new student gets a Free 3-Day Demo Class. Pehle padhai dekhein, phir admission lein.</div>
+                </div>
+                <div class="faq-item bg-brand-soft dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 overflow-hidden">
+                    <button type="button" onclick="toggleFaq(this)" class="w-full p-5 text-left font-bold text-brand-navy dark:text-white flex justify-between items-center gap-4 text-sm sm:text-base">
+                        <span>4. How do parents get attendance &amp; test updates?</span>
+                        <i class="fa-solid fa-chevron-down text-brand-gold transition-transform duration-200"></i>
+                    </button>
+                    <div class="faq-body hidden px-5 pb-5 text-sm text-slate-700 dark:text-slate-300">Parents receive regular WhatsApp updates regarding weekly test scores, attendance, and improvement areas.</div>
+                </div>
+                <div class="faq-item bg-brand-soft dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 overflow-hidden">
+                    <button type="button" onclick="toggleFaq(this)" class="w-full p-5 text-left font-bold text-brand-navy dark:text-white flex justify-between items-center gap-4 text-sm sm:text-base">
+                        <span>5. Which boards are covered?</span>
+                        <i class="fa-solid fa-chevron-down text-brand-gold transition-transform duration-200"></i>
+                    </button>
+                    <div class="faq-body hidden px-5 pb-5 text-sm text-slate-700 dark:text-slate-300">We teach Classes 1 to 10 across UP Board, ICSE, and CBSE in bilingual (Hindi &amp; English) support.</div>
+                </div>
+                <div class="faq-item bg-brand-soft dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 overflow-hidden">
+                    <button type="button" onclick="toggleFaq(this)" class="w-full p-5 text-left font-bold text-brand-navy dark:text-white flex justify-between items-center gap-4 text-sm sm:text-base">
+                        <span>6. What are the coaching timings and address?</span>
+                        <i class="fa-solid fa-chevron-down text-brand-gold transition-transform duration-200"></i>
+                    </button>
+                    <div class="faq-body hidden px-5 pb-5 text-sm text-slate-700 dark:text-slate-300">Monday to Saturday, 3:00 PM – 8:00 PM (Sunday Special Tests). Address: Near Bus Stop, Raebareli, Uttar Pradesh.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. ADMISSION / FREE DEMO FORM & CONTACT SECTION -->
+    <section id="admission" class="py-16 sm:py-20 bg-brand-soft dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-10 items-start">
+                <!-- Contact Details -->
+                <div class="lg:col-span-5 space-y-6">
+                    <div>
+                        <span class="inline-block bg-brand-gold text-brand-navyDark font-extrabold text-xs uppercase tracking-widest px-3.5 py-1.5 rounded-full">Admissions Open</span>
+                        <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-brand-navy dark:text-white mt-3">Book Your Free 3-Day Demo Class</h2>
+                        <p class="text-slate-600 dark:text-slate-300 mt-2 text-sm sm:text-base">Fill out the form and send your inquiry directly to Ansh Sir on WhatsApp.</p>
+                    </div>
+
+                    <div class="bg-white dark:bg-slate-900 rounded-3xl p-6 border border-slate-200 dark:border-slate-800 space-y-4 shadow-sm text-sm">
+                        <div class="flex items-start gap-3.5">
+                            <div class="w-10 h-10 rounded-xl bg-blue-100 dark:bg-slate-800 text-brand-navy dark:text-brand-gold flex items-center justify-center shrink-0"><i class="fa-solid fa-location-dot"></i></div>
+                            <div>
+                                <div class="font-bold text-brand-navy dark:text-white">Address</div>
+                                <div class="text-slate-600 dark:text-slate-300">Near Bus Stop, Raebareli, Uttar Pradesh</div>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3.5">
+                            <div class="w-10 h-10 rounded-xl bg-green-100 dark:bg-slate-800 text-green-700 dark:text-green-400 flex items-center justify-center shrink-0"><i class="fa-solid fa-phone"></i></div>
+                            <div>
+                                <div class="font-bold text-brand-navy dark:text-white">Phone &amp; WhatsApp</div>
+                                <a href="tel:6306953513" class="text-slate-600 dark:text-slate-300 hover:text-brand-navy font-semibold">6306953513</a>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3.5">
+                            <div class="w-10 h-10 rounded-xl bg-amber-100 dark:bg-slate-800 text-amber-700 dark:text-brand-gold flex items-center justify-center shrink-0"><i class="fa-solid fa-envelope"></i></div>
+                            <div>
+                                <div class="font-bold text-brand-navy dark:text-white">Email</div>
+                                <a href="mailto:anshk32689@gmail.com" class="text-slate-600 dark:text-slate-300 hover:text-brand-navy">anshk32689@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3.5">
+                            <div class="w-10 h-10 rounded-xl bg-red-100 dark:bg-slate-800 text-red-600 flex items-center justify-center shrink-0"><i class="fa-brands fa-youtube"></i></div>
+                            <div>
+                                <div class="font-bold text-brand-navy dark:text-white">YouTube Channel</div>
+                                <div class="text-slate-600 dark:text-slate-300">Ansh Success point</div>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3.5">
+                            <div class="w-10 h-10 rounded-xl bg-blue-100 dark:bg-slate-800 text-brand-navy dark:text-brand-gold flex items-center justify-center shrink-0"><i class="fa-regular fa-clock"></i></div>
+                            <div>
+                                <div class="font-bold text-brand-navy dark:text-white">Timings</div>
+                                <div class="text-slate-600 dark:text-slate-300">Mon–Sat, 3:00 PM – 8:00 PM</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- WhatsApp Admission Form -->
+                <div class="lg:col-span-7 bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-9 border border-slate-200 dark:border-slate-800 shadow-lg">
+                    <h3 class="font-display text-2xl font-bold text-brand-navy dark:text-white mb-6">Admission / Demo Inquiry Form</h3>
+                    <form id="admission-form" class="space-y-4">
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="st-name" class="block text-xs font-bold uppercase text-slate-600 dark:text-slate-300 mb-1.5">Student Name *</label>
+                                <input id="st-name" type="text" required placeholder="Enter student name" class="w-full px-4 py-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-brand-ink dark:text-white text-sm focus:outline-none focus:border-brand-gold">
+                            </div>
+                            <div>
+                                <label for="st-phone" class="block text-xs font-bold uppercase text-slate-600 dark:text-slate-300 mb-1.5">Phone / WhatsApp *</label>
+                                <input id="st-phone" type="tel" required pattern="[0-9]{10}" placeholder="10-digit mobile number" class="w-full px-4 py-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-brand-ink dark:text-white text-sm focus:outline-none focus:border-brand-gold">
+                            </div>
+                        </div>
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="st-course" class="block text-xs font-bold uppercase text-slate-600 dark:text-slate-300 mb-1.5">Select Batch *</label>
+                                <select id="st-course" class="w-full px-4 py-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-brand-ink dark:text-white text-sm focus:outline-none focus:border-brand-gold">
+                                    <option value="Foundation Batch (Classes 1–5)">Foundation Batch (Classes 1–5)</option>
+                                    <option value="Middle School (Classes 6–8)">Middle School (Classes 6–8)</option>
+                                    <option value="High School Board (Classes 9–10)">High School Board (Classes 9–10)</option>
+                                    <option value="NMMS / Navodaya / Sainik School">NMMS / Navodaya / Sainik School</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="st-board" class="block text-xs font-bold uppercase text-slate-600 dark:text-slate-300 mb-1.5">Board</label>
+                                <select id="st-board" class="w-full px-4 py-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-brand-ink dark:text-white text-sm focus:outline-none focus:border-brand-gold">
+                                    <option value="UP Board">UP Board</option>
+                                    <option value="ICSE Board">ICSE Board</option>
+                                    <option value="CBSE Board">CBSE Board</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div>
+                            <label for="st-msg" class="block text-xs font-bold uppercase text-slate-600 dark:text-slate-300 mb-1.5">Message (Optional)</label>
+                            <textarea id="st-msg" rows="3" placeholder="Any specific question or subject..." class="w-full px-4 py-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-brand-ink dark:text-white text-sm focus:outline-none focus:border-brand-gold"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-green-600 hover:bg-green-700 text-white font-extrabold py-4 rounded-xl shadow-lg transition flex items-center justify-center gap-2 text-base">
+                            <i class="fa-brands fa-whatsapp text-xl"></i> Send Inquiry on WhatsApp
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 12. FOOTER -->
+    <footer class="bg-brand-navyDark text-slate-200 py-10 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm">
+            <div>
+                <span class="font-display font-extrabold text-white">Ansh Success <span class="text-brand-gold">Classes</span></span> — Near Bus Stop, Raebareli, UP.
+            </div>
+            <button type="button" id="demo-mode-btn" onclick="toggleDemoMode()" class="px-4 py-2 rounded-xl bg-slate-800 hover:bg-brand-gold hover:text-brand-navyDark text-white font-bold border border-slate-700 transition flex items-center gap-2">
+                <i class="fa-solid fa-pen-to-square"></i> <span id="demo-mode-label">Admin Demo Mode: OFF</span>
+            </button>
+        </div>
+    </footer>
+
+    <!-- 11. FLOATING ACTION DOCK -->
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col items-end gap-2.5">
+        <button type="button" id="back-to-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" aria-label="Back to Top" class="hidden w-11 h-11 rounded-full bg-brand-navy text-brand-gold border border-brand-gold shadow-lg items-center justify-center hover:scale-110 transition">
+            <i class="fa-solid fa-arrow-up"></i>
+        </button>
+        <button type="button" onclick="openCallbackModal()" aria-label="Request Callback" class="w-12 h-12 rounded-full bg-brand-gold hover:bg-brand-goldHover text-brand-navyDark shadow-xl flex items-center justify-center hover:scale-110 transition" title="Request Callback">
+            <i class="fa-solid fa-headset text-lg"></i>
+        </button>
+        <a href="tel:6306953513" aria-label="Direct Call" class="w-12 h-12 rounded-full bg-brand-navy hover:bg-brand-blue text-white shadow-xl flex items-center justify-center hover:scale-110 transition" title="Call 6306953513">
+            <i class="fa-solid fa-phone text-lg"></i>
+        </a>
+        <a href="https://wa.me/916306953513" target="_blank" aria-label="WhatsApp" class="w-14 h-14 rounded-full bg-green-500 hover:bg-green-600 text-white shadow-2xl flex items-center justify-center hover:scale-110 transition" title="WhatsApp Chat">
+            <i class="fa-brands fa-whatsapp text-3xl"></i>
+        </a>
+    </div>
+
+    <!-- Note Preview Modal -->
+    <div id="note-modal" class="hidden fixed inset-0 z-50 bg-black/70 flex items-center justify-center p-4">
+        <div class="bg-white dark:bg-slate-900 text-brand-ink dark:text-white rounded-3xl max-w-md w-full p-6 shadow-2xl border border-slate-200 dark:border-slate-700 space-y-4">
+            <h3 id="note-modal-title" class="font-display font-bold text-xl text-brand-navy dark:text-white">Study Material</h3>
+            <p class="text-sm text-slate-600 dark:text-slate-300">Click below to request this complete PDF directly from Ansh Sir on WhatsApp.</p>
+            <div class="flex gap-3">
+                <button type="button" onclick="closeModal('note-modal')" class="w-1/2 py-2.5 rounded-xl bg-slate-200 dark:bg-slate-700 text-slate-800 dark:text-white font-bold text-sm">Close</button>
+                <a id="note-wp-link" href="#" target="_blank" class="w-1/2 py-2.5 rounded-xl bg-green-600 hover:bg-green-700 text-white font-bold text-sm text-center">Get on WhatsApp</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Gallery Lightbox Modal -->
+    <div id="lightbox-modal" class="hidden fixed inset-0 z-50 bg-black/75 flex items-center justify-center p-4">
+        <div class="bg-white dark:bg-slate-900 text-brand-ink dark:text-white rounded-3xl max-w-md w-full p-6 shadow-2xl text-center space-y-4 border border-slate-200 dark:border-slate-700">
+            <div class="w-14 h-14 mx-auto rounded-2xl bg-amber-100 text-brand-gold flex items-center justify-center text-3xl"><i class="fa-solid fa-trophy"></i></div>
+            <h3 id="lb-title" class="font-display font-bold text-xl text-brand-navy dark:text-white">Highlight</h3>
+            <p id="lb-desc" class="text-sm text-slate-600 dark:text-slate-300"></p>
+            <button type="button" onclick="closeModal('lightbox-modal')" class="w-full py-2.5 rounded-xl bg-brand-navy text-white font-bold text-sm">Close</button>
+        </div>
+    </div>
+
+    <!-- Callback Request Modal -->
+    <div id="callback-modal" class="hidden fixed inset-0 z-50 bg-black/70 flex items-center justify-center p-4">
+        <div class="bg-white dark:bg-slate-900 text-brand-ink dark:text-white rounded-3xl max-w-md w-full p-6 shadow-2xl space-y-4 border border-slate-200 dark:border-slate-700">
+            <div class="flex justify-between items-center">
+                <h3 class="font-display font-bold text-xl text-brand-navy dark:text-white">Request a Callback</h3>
+                <button type="button" onclick="closeModal('callback-modal')" class="text-slate-400 hover:text-red-500 text-xl"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <form id="callback-form" class="space-y-3">
+                <input id="cb-name" type="text" required placeholder="Your Name" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-brand-ink dark:text-white text-sm">
+                <input id="cb-phone" type="tel" required pattern="[0-9]{10}" placeholder="10-digit Mobile Number" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-brand-ink dark:text-white text-sm">
+                <button type="submit" class="w-full bg-brand-gold hover:bg-brand-goldHover text-brand-navyDark font-extrabold py-3 rounded-xl text-sm">Send Callback Request</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Pure Vanilla JavaScript -->
+    <script>
+        // Theme Toggle (Light by default, clean Dark Mode switch)
+        function toggleTheme() {
+            document.documentElement.classList.toggle('dark');
+        }
+        document.getElementById('theme-toggle').addEventListener('click', toggleTheme);
+        document.getElementById('mobile-theme-toggle').addEventListener('click', toggleTheme);
+
+        // Mobile Menu
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+
+        // Modal Helper
+        function closeModal(id) {
+            document.getElementById(id).classList.add('hidden');
+        }
+
+        // Course Filter Pills
+        function filterCourses(cat, btn) {
+            document.querySelectorAll('.course-pill').forEach(b => b.classList.remove('pill-active'));
+            btn.classList.add('pill-active');
+            document.querySelectorAll('.course-card').forEach(card => {
+                card.style.display = (cat === 'all' || card.dataset.cat === cat) ? 'flex' : 'none';
+            });
+        }
+
+        // Book Course Shortcut
+        function bookCourse(name) {
+            document.getElementById('st-course').value = name;
+            document.getElementById('admission').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Fee Structure Toggle (Monthly vs Yearly Combo - Save 20%)
+        function setFeeMode(mode) {
+            const mBtn = document.getElementById('fee-monthly-btn');
+            const yBtn = document.getElementById('fee-yearly-btn');
+            if (mode === 'monthly') {
+                mBtn.classList.add('pill-active');
+                yBtn.classList.remove('pill-active');
+            } else {
+                yBtn.classList.add('pill-active');
+                mBtn.classList.remove('pill-active');
+            }
+            document.querySelectorAll('.fee-amount').forEach(el => {
+                el.textContent = el.getAttribute(`data-${mode}`);
+            });
+            document.querySelectorAll('.fee-unit').forEach(el => {
+                el.textContent = mode === 'monthly' ? '/ month' : '/ year (combo)';
+            });
+        }
+
+        // Timetable Filter Pills
+        function filterTimetable(batch, btn) {
+            document.querySelectorAll('.tt-pill').forEach(b => b.classList.remove('pill-active'));
+            btn.classList.add('pill-active');
+            document.querySelectorAll('.tt-row').forEach(row => {
+                row.style.display = (batch === 'all' || row.dataset.batch === batch) ? '' : 'none';
+            });
+        }
+
+        // Notes Filter & Modal
+        function filterNotes(sub, btn) {
+            document.querySelectorAll('.note-pill').forEach(b => b.classList.remove('pill-active'));
+            btn.classList.add('pill-active');
+            document.querySelectorAll('.note-card').forEach(card => {
+                card.style.display = (sub === 'all' || card.dataset.sub === sub) ? 'flex' : 'none';
+            });
+        }
+        function openNoteModal(title) {
+            document.getElementById('note-modal-title').textContent = title;
+            document.getElementById('note-wp-link').href = `https://wa.me/916306953513?text=${encodeURIComponent('Hello Ansh Sir, please share PDF notes for: ' + title)}`;
+            document.getElementById('note-modal').classList.remove('hidden');
+        }
+
+        // Gallery Filter & Lightbox
+        function filterGallery(cat, btn) {
+            document.querySelectorAll('.gal-pill').forEach(b => b.classList.remove('pill-active'));
+            btn.classList.add('pill-active');
+            document.querySelectorAll('.gal-card').forEach(card => {
+                card.style.display = (cat === 'all' || card.dataset.cat === cat) ? 'block' : 'none';
+            });
+        }
+        function openLightbox(title, desc) {
+            document.getElementById('lb-title').textContent = title;
+            document.getElementById('lb-desc').textContent = desc;
+            document.getElementById('lightbox-modal').classList.remove('hidden');
+        }
+
+        // FAQ Accordion
+        function toggleFaq(btn) {
+            const body = btn.nextElementSibling;
+            const icon = btn.querySelector('i');
+            body.classList.toggle('hidden');
+            icon.classList.toggle('rotate-180');
+        }
+
+        // Callback Modal & Form
+        function openCallbackModal() {
+            document.getElementById('callback-modal').classList.remove('hidden');
+        }
+        document.getElementById('callback-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('cb-name').value.trim();
+            const phone = document.getElementById('cb-phone').value.trim();
+            window.open(`https://wa.me/916306953513?text=${encodeURIComponent('Callback Request - Name: ' + name + ', Phone: ' + phone)}`, '_blank');
+            closeModal('callback-modal');
+            this.reset();
+        });
+
+        // Admission Form -> WhatsApp
+        document.getElementById('admission-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('st-name').value.trim();
+            const phone = document.getElementById('st-phone').value.trim();
+            const course = document.getElementById('st-course').value;
+            const board = document.getElementById('st-board').value;
+            const msg = document.getElementById('st-msg').value.trim();
+            const text = `*New Free Demo / Admission Inquiry*\nName: ${name}\nPhone: ${phone}\nBatch: ${course}\nBoard: ${board}${msg ? '\nMessage: ' + msg : ''}`;
+            window.open(`https://wa.me/916306953513?text=${encodeURIComponent(text)}`, '_blank');
+            this.reset();
+        });
+
+        // Admin / Edit Demo Mode Toggle
+        function toggleDemoMode() {
+            document.body.classList.toggle('demo-edit-mode');
+            const isOn = document.body.classList.contains('demo-edit-mode');
+            document.getElementById('demo-mode-label').textContent = isOn ? 'Admin Demo Mode: ON' : 'Admin Demo Mode: OFF';
+        }
+
+        // Back-to-Top visibility
+        window.addEventListener('scroll', () => {
+            const btn = document.getElementById('back-to-top');
+            if (window.scrollY > 350) {
+                btn.classList.remove('hidden');
+                btn.classList.add('flex');
+            } else {
+                btn.classList.add('hidden');
+                btn.classList.remove('flex');
+            }
+        });
+
+        // Live 5-Question NMMS / Class 8 Quiz
+        const quizData = [
+            { subject: 'Maths (NMMS)', q: 'If 2x + 5 = 17, what is the value of x?', options: ['5', '6', '7', '8'], answer: 1, exp: '2x = 17 - 5 = 12, so x = 6.' },
+            { subject: 'Science (Class 8)', q: 'Which non-metal is liquid at room temperature?', options: ['Mercury', 'Bromine', 'Sodium', 'Iron'], answer: 1, exp: 'Bromine is a liquid non-metal at room temperature (Mercury is a metal).' },
+            { subject: 'Hindi Grammar', q: '"सूर्य" का पर्यायवाची शब्द कौन-सा है?', options: ['दिनकर', 'राकेश', 'पवन', 'जलज'], answer: 0, exp: 'सूर्य के पर्यायवाची दिनकर, दिवाकर और भास्कर हैं।' },
+            { subject: 'Reasoning (MAT)', q: 'Find the next number: 2, 6, 12, 20, ?', options: ['28', '30', '32', '36'], answer: 1, exp: 'Differences are +4, +6, +8, +10 => 20 + 10 = 30.' },
+            { subject: 'Science (Class 8)', q: 'What is the SI unit of Force?', options: ['Joule', 'Pascal', 'Newton', 'Watt'], answer: 2, exp: 'The SI unit of Force is Newton (N).' }
+        ];
+
+        let qIndex = 0, qScore = 0, qTime = 120, qTimer = null, qLocked = false;
+
+        function startQuiz() {
+            qIndex = 0; qScore = 0; qTime = 120;
+            document.getElementById('quiz-result').classList.add('hidden');
+            document.getElementById('quiz-body').classList.remove('hidden');
+            document.getElementById('quiz-score').textContent = '0.00';
+            clearInterval(qTimer);
+            qTimer = setInterval(() => {
+                if (qTime <= 0) return finishQuiz();
+                qTime--;
+                const m = String(Math.floor(qTime / 60)).padStart(2, '0');
+                const s = String(qTime % 60).padStart(2, '0');
+                document.getElementById('quiz-timer').textContent = `${m}:${s}`;
+            }, 1000);
+            renderQuestion();
+        }
+
+        function renderQuestion() {
+            qLocked = false;
+            const item = quizData[qIndex];
+            document.getElementById('quiz-progress').textContent = `Question ${qIndex + 1} / ${quizData.length}`;
+            document.getElementById('quiz-subject').textContent = item.subject;
+            document.getElementById('quiz-question').textContent = item.q;
+            document.getElementById('quiz-explanation').classList.add('hidden');
+            document.getElementById('quiz-next-btn').classList.add('hidden');
+
+            const box = document.getElementById('quiz-options');
+            box.innerHTML = '';
+            item.options.forEach((opt, i) => {
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = 'quiz-option text-left p-4 rounded-xl border-2 border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-brand-ink dark:text-white font-semibold text-sm sm:text-base';
+                btn.textContent = `${String.fromCharCode(65 + i)}. ${opt}`;
+                btn.onclick = () => checkAnswer(i, btn);
+                box.appendChild(btn);
+            });
+        }
+
+        function checkAnswer(idx, btn) {
+            if (qLocked) return;
+            qLocked = true;
+            const item = quizData[qIndex];
+            const buttons = document.querySelectorAll('#quiz-options button');
+            buttons.forEach(b => b.disabled = true);
+            const expBox = document.getElementById('quiz-explanation');
+
+            if (idx === item.answer) {
+                qScore += 1;
+                btn.className = 'p-4 rounded-xl border-2 border-green-600 bg-green-100 text-green-900 font-bold text-left text-sm sm:text-base';
+                expBox.className = 'mt-5 p-4 rounded-xl text-sm font-semibold border border-green-300 bg-green-50 text-green-900';
+                expBox.textContent = `Correct! (+1.0) — ${item.exp}`;
+            } else {
+                qScore -= 0.25;
+                btn.className = 'p-4 rounded-xl border-2 border-red-600 bg-red-100 text-red-900 font-bold text-left text-sm sm:text-base';
+                buttons[item.answer].className = 'p-4 rounded-xl border-2 border-green-600 bg-green-100 text-green-900 font-bold text-left text-sm sm:text-base';
+                expBox.className = 'mt-5 p-4 rounded-xl text-sm font-semibold border border-red-300 bg-red-50 text-red-900';
+                expBox.textContent = `Wrong! (-0.25) — ${item.exp}`;
+            }
+            document.getElementById('quiz-score').textContent = qScore.toFixed(2);
+            expBox.classList.remove('hidden');
+            document.getElementById('quiz-next-btn').classList.remove('hidden');
+        }
+
+        document.getElementById('quiz-next-btn').addEventListener('click', () => {
+            qIndex++;
+            if (qIndex < quizData.length) renderQuestion();
+            else finishQuiz();
+        });
+
+        function finishQuiz() {
+            clearInterval(qTimer);
+            document.getElementById('quiz-body').classList.add('hidden');
+            document.getElementById('quiz-result').classList.remove('hidden');
+            document.getElementById('quiz-final-score').textContent = `${qScore.toFixed(2)} / ${quizData.length}.00`;
+        }
+
+        startQuiz();
+    </script>
+</body>
+</html>
